@@ -52,7 +52,3 @@ Key design goals:
 * Team collaboration features
 * Exportable reports and analytics
 
-## Author
-
-Jatin Negi
-
