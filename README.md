@@ -1,16 +1,58 @@
-# React + Vite
+# Review Intelligence Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+Review Intelligence Dashboard is a modern SaaS-style dashboard designed for Ecommerce Brand Owners who receive thousands of customer reviews across multiple platforms every month.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The goal of this dashboard is to help brands quickly understand customer sentiment, identify common issues, discover positive feedback trends, and take action based on AI-generated insights.
 
-## React Compiler
+## Problem Statement
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Ecommerce brands receive a large volume of reviews from platforms such as Amazon, Flipkart, Shopify, and others. Manually analyzing these reviews is time-consuming and inefficient.
 
-## Expanding the ESLint configuration
+This dashboard provides a centralized view of review analytics and highlights the most important insights.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+* KPI Cards for key review metrics
+* AI Review Summary
+* Sentiment Analysis
+* Review Trend Visualization
+* Top Issues and Top Praises
+* Critical Alerts Section
+* Recommended Actions
+* Review Explorer with Filters
+* Responsive and Modern UI
+
+## Tech Stack
+
+* React
+* Tailwind CSS
+* Recharts
+* Vite
+
+## Design Approach
+
+The dashboard was designed with a product-first mindset. Instead of showing raw review data, the focus is on helping users quickly identify trends, customer pain points, and actionable insights.
+
+Key design goals:
+
+* Clean and modern SaaS interface
+* Easy-to-understand analytics
+* Insight-driven experience
+* Responsive layout
+* Minimal and professional design
+
+## Future Improvements
+
+* Multi-platform review integration
+* AI-powered sentiment classification
+* Automated review responses
+* Advanced filtering and search
+* Team collaboration features
+* Exportable reports and analytics
+
+## Author
+
+Jatin Negi
+
